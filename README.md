@@ -28,7 +28,7 @@
 
 再试一道[西安交通大学线性代数导读里的自编练习](https://by.baoyanyun.com/finals/s/xjtu/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/?utm_source=github&utm_campaign=course_guide_01)，看看能否独立找出需要单独讨论的参数值。
 
-[按学校选课，查看 9 个导读与选卷建议](skills/finals-study-guide/SKILL.md) · 可直接阅读，也可把 `skills/finals-study-guide` 文件夹交给支持技能的助手，试着问“西电信号与系统明天考，想练离散卷积，今天先做哪道题？”
+[按学校选课，查看 9 个导读和自测方法](skills/finals-study-guide/SKILL.md) · 可直接阅读，也可把 `skills/finals-study-guide` 文件夹交给支持技能的助手，试着问“西电信号与系统明天考，想练离散卷积，今天先做哪道题？”
 
 ## 先做一次 10 分钟诊断
 
@@ -54,7 +54,7 @@
 
 **只剩两晚时**，第一晚完成诊断，针对第一处错误重做一道课堂例题。第二晚先闭卷复测，再限时做一组混合题。最后核实考场、时间和允许携带的物品。
 
-选卷前先核对学年、学期、教材版次和题图。练习材料不足时，可以在[期末资料目录](https://by.baoyanyun.com/finals/?utm_source=github&utm_campaign=study_guide_01)按学校和课程查找条目。目录信息仅供筛选，考试范围以任课教师通知为准。
+先核对学期、教材版次和考试范围。可以在[期末资料目录](https://by.baoyanyun.com/finals/?utm_source=github&utm_campaign=study_guide_01)按学校和课程找复习清单。课程导读可以直接阅读，登录后可勾选复习任务。
 
 ## 成绩怎么算
 
@@ -80,34 +80,45 @@
 
 这两个目标相差 1 分。安排复习前，先确认考核看的是哪一个指标。代入自己的成绩时，核对计入课程、重修处理、分档边界和舍入规则。若要多试几种剩余学分组合，可用[学分绩计算器](https://by.baoyanyun.com/gpa/?utm_source=github&utm_campaign=study_guide_01)交叉检查。
 
+## 考完一门课，怎样把作业变成面试素材？
+
+挑一份你亲手改过两版的课程作业。先遮住分数和评语，给两版各写一句话，说明自己改了什么、为什么改。再找一张图、一行计算或者一组测试结果，看看它能不能支撑这个解释。
+
+以程序设计课为例，第一版逐个查找重复项，第二版改用集合。面试时可以先演示输入 `[2, 2, 1]` 的处理结果。接着请同学追问“如果输出要保留原来的顺序呢？”这时要讲清楚集合负责判重，输出顺序由遍历原列表的顺序决定。最后再试一个空列表，说明如何处理边界。
+
+| 准备阶段 | 当天能完成的一件事 |
+| --- | --- |
+| 整理申请材料 | 打开[申请材料清单](https://by.baoyanyun.com/preparation/checklist/?utm_source=github&utm_campaign=prep_check_01)，核对这项成果要附哪一份证明 |
+| 练习自我介绍 | 对照[自我介绍提纲](https://by.baoyanyun.com/preparation/self-introduction/?utm_source=github&utm_campaign=prep_intro_01)，把这次修改讲成一段 30 秒的经历 |
+| 模拟追问 | 用[面试问题与复盘](https://by.baoyanyun.com/preparation/interview-questions/?utm_source=github&utm_campaign=prep_interview_01)记录一个答不好的问题，第二天重答 |
+| 跟进截止日期 | 将网申、推荐信和复试时间分别记到[申请日历](https://by.baoyanyun.com/applications/?utm_source=github&utm_campaign=prep_calendar_01)里 |
+
 ## 按学校找期末资料
 
-**先核对课程，再挑试卷。** 如果课程名只差一个字，先看培养方案中的课程代码和授课学院。找到同一学期的 A、B 卷后，可以用一份找出薄弱章节，另一份留到第二天闭卷复测。
+**先核对课程，再确定复习任务。** 例如，长安大学的「液压传动」和「液压与气压传动」分列在两个目录中。先对照培养方案中的课程代码和教材目录，再选与本学期范围相符的练习。
 
-例如，长安大学的「液压传动」和「液压与气压传动」在目录里分列。先对照自己的教材目录，再确认试题是否包含本学期没讲的章节。
+| 学校目录 | 课程数 | 可查课程举例 |
+| --- | ---: | --- |
+| [长安大学](https://by.baoyanyun.com/finals/s/chd/?utm_source=github&utm_campaign=school_index_01) | 146 | 工程热力学、线性代数、高等数学 |
+| [西安交通大学](https://by.baoyanyun.com/finals/s/xjtu/?utm_source=github&utm_campaign=school_index_01) | 127 | 高等数学、线性代数、大学物理 |
+| [西安电子科技大学](https://by.baoyanyun.com/finals/s/xdu/?utm_source=github&utm_campaign=school_index_01) | 67 | Python语言、通信原理、信号与系统 |
+| [安徽大学](https://by.baoyanyun.com/finals/s/ahu/?utm_source=github&utm_campaign=school_index_01) | 12 | 高等数学 A（一）、大学物理 A（上）、线性代数 A |
+| [复旦大学](https://by.baoyanyun.com/finals/s/fdu/?utm_source=github&utm_campaign=school_index_01) | 6 | 高等数学 A（下）、高等数学 C（下）、高等数学 A（上） |
+| [电子科技大学](https://by.baoyanyun.com/finals/s/uestc/?utm_source=github&utm_campaign=school_index_01) | 8 | 半导体物理 A、信号与系统、信息论与编码 |
+| [浙江大学](https://by.baoyanyun.com/finals/s/zju/?utm_source=github&utm_campaign=school_index_01) | 3 | C 程序设计专题、程序设计基础、计算机组成与设计 |
+| [西北工业大学](https://by.baoyanyun.com/finals/s/npu/?utm_source=github&utm_campaign=school_index_01) | 6 | 离散数学、组合数学（研究生）、计算机网络原理 |
+| [华中科技大学](https://by.baoyanyun.com/finals/s/hust/?utm_source=github&utm_campaign=school_index_01) | 3 | 编译原理、微积分（一）上、微积分（一）下 |
+| [西安邮电大学](https://by.baoyanyun.com/finals/s/xupt/?utm_source=github&utm_campaign=school_index_01) | 4 | 概率论与数理统计 B、计算机组成与设计、数字电路与逻辑设计 D |
+| [华东师范大学](https://by.baoyanyun.com/finals/s/ecnu/?utm_source=github&utm_campaign=school_index_01) | 4 | 高等数学 A（下）、高等数学 B、高等数学 C（二） |
+| [长春大学](https://by.baoyanyun.com/finals/s/ccu/?utm_source=github&utm_campaign=school_index_01) | 3 | 交通工程概论、交通规划、交通运输行政管理 |
+| [苏州科技大学](https://by.baoyanyun.com/finals/s/sust/?utm_source=github&utm_campaign=school_index_01) | 2 | 普通物理（一）上、普通物理（二）下 |
+| [西安科技大学](https://by.baoyanyun.com/finals/s/xust/?utm_source=github&utm_campaign=school_index_01) | 2 | 人工智能导论、人工智能概论 |
+| [长江大学](https://by.baoyanyun.com/finals/s/yangtze/?utm_source=github&utm_campaign=school_index_01) | 2 | 知识产权法、经济法 |
+| [北京邮电大学](https://by.baoyanyun.com/finals/s/bupt/?utm_source=github&utm_campaign=school_index_01) | 1 | 离散数学 |
+| [西南大学](https://by.baoyanyun.com/finals/s/swu/?utm_source=github&utm_campaign=school_index_01) | 1 | 弹性力学 |
+| [西南交通大学](https://by.baoyanyun.com/finals/s/swjtu/?utm_source=github&utm_campaign=school_index_01) | 1 | Java程序设计 |
 
-| 学校目录 | 课程数 | 资料条目 | 可查课程举例 |
-| --- | ---: | ---: | --- |
-| [长安大学](https://by.baoyanyun.com/finals/s/chd/?utm_source=github&utm_campaign=school_index_01) | 146 | 288 | 工程热力学、线性代数、高等数学 |
-| [西安交通大学](https://by.baoyanyun.com/finals/s/xjtu/?utm_source=github&utm_campaign=school_index_01) | 127 | 207 | 高等数学、线性代数、大学物理 |
-| [西安电子科技大学](https://by.baoyanyun.com/finals/s/xdu/?utm_source=github&utm_campaign=school_index_01) | 67 | 130 | Python语言、通信原理、信号与系统 |
-| [安徽大学](https://by.baoyanyun.com/finals/s/ahu/?utm_source=github&utm_campaign=school_index_01) | 12 | 64 | 高等数学 A（一）、大学物理 A（上）、线性代数 A |
-| [复旦大学](https://by.baoyanyun.com/finals/s/fdu/?utm_source=github&utm_campaign=school_index_01) | 6 | 54 | 高等数学 A（下）、高等数学 C（下）、高等数学 A（上） |
-| [电子科技大学](https://by.baoyanyun.com/finals/s/uestc/?utm_source=github&utm_campaign=school_index_01) | 8 | 18 | 半导体物理 A、信号与系统、信息论与编码 |
-| [浙江大学](https://by.baoyanyun.com/finals/s/zju/?utm_source=github&utm_campaign=school_index_01) | 3 | 16 | C 程序设计专题、程序设计基础、计算机组成与设计 |
-| [西北工业大学](https://by.baoyanyun.com/finals/s/npu/?utm_source=github&utm_campaign=school_index_01) | 6 | 15 | 离散数学、组合数学（研究生）、计算机网络原理 |
-| [华中科技大学](https://by.baoyanyun.com/finals/s/hust/?utm_source=github&utm_campaign=school_index_01) | 3 | 11 | 编译原理、微积分（一）上、微积分（一）下 |
-| [西安邮电大学](https://by.baoyanyun.com/finals/s/xupt/?utm_source=github&utm_campaign=school_index_01) | 4 | 11 | 概率论与数理统计 B、计算机组成与设计、数字电路与逻辑设计 D |
-| [华东师范大学](https://by.baoyanyun.com/finals/s/ecnu/?utm_source=github&utm_campaign=school_index_01) | 4 | 4 | 高等数学 A（下）、高等数学 B、高等数学 C（二） |
-| [长春大学](https://by.baoyanyun.com/finals/s/ccu/?utm_source=github&utm_campaign=school_index_01) | 3 | 3 | 交通工程概论、交通规划、交通运输行政管理 |
-| [苏州科技大学](https://by.baoyanyun.com/finals/s/sust/?utm_source=github&utm_campaign=school_index_01) | 2 | 2 | 普通物理（一）上、普通物理（二）下 |
-| [西安科技大学](https://by.baoyanyun.com/finals/s/xust/?utm_source=github&utm_campaign=school_index_01) | 2 | 2 | 人工智能导论、人工智能概论 |
-| [长江大学](https://by.baoyanyun.com/finals/s/yangtze/?utm_source=github&utm_campaign=school_index_01) | 2 | 2 | 知识产权法、经济法 |
-| [北京邮电大学](https://by.baoyanyun.com/finals/s/bupt/?utm_source=github&utm_campaign=school_index_01) | 1 | 1 | 离散数学 |
-| [西南大学](https://by.baoyanyun.com/finals/s/swu/?utm_source=github&utm_campaign=school_index_01) | 1 | 1 | 弹性力学 |
-| [西南交通大学](https://by.baoyanyun.com/finals/s/swjtu/?utm_source=github&utm_campaign=school_index_01) | 1 | 1 | Java程序设计 |
-
-2026 年 12 月 26 日核对，共 18 所学校、398 个校内课程目录、830 条资料索引。同名课程在不同学校分别计数。一门课可能有多份资料，部分目录只覆盖个别课程。外部材料的查看条件以来源页为准。学校名称仅用于检索。
+2026 年 12 月 26 日核对，共 18 所学校、398 个校内课程目录。同名课程在不同学校分别计数，学校名称仅用于检索。课程数按复习清单统计。
 
 ## 关于这份资料
 
